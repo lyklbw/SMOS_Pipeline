@@ -25,17 +25,6 @@ SMOS_Pipeline/
 The two data files are not included in the git repository. Obtain them from the course
 instructor and put them in `Data/` (see [Data/README.md](Data/README.md)).
 
-## Background notes
-
-`SMOS_en.ipynb` (English) and `SMOS.ipynb` (Chinese) explain the physics and signal processing
-behind this pipeline: the MIRAS Y-shaped array, baselines and the (u,v) coverage, how visibilities
-relate to the brightness temperature, fringe washing, hexagonal sampling and the origin of the
-AF-FOV, and the SMOS L1A/L1B/L1C data levels. Reading them before starting the task is
-recommended.
-
-The notebooks need a Jupyter kernel and a few extra packages for the interactive figures
-(`scipy`, `ipywidgets`, `ipykernel`). See section 0 of the notebook for the tested versions.
-
 ## Requirements
 
 Python 3.9+, `numpy`, `torch`, `matplotlib`. About 4 GB of free RAM is needed to load the dataset.

@@ -21,12 +21,6 @@ SMOS_Pipeline/
 
 两个数据文件不包含在 git 仓库中，请向课程老师获取，并放到 `Data/` 目录下（见 [Data/README.md](Data/README.md)）。
 
-## 背景笔记
-
-`SMOS.ipynb`（中文）和 `SMOS_en.ipynb`（英文）讲解了这个 pipeline 背后的物理和信号处理原理：MIRAS 的 Y 型阵列、基线与 (u,v) 覆盖、可见度与亮温的关系、条纹清洗效应、六边形采样与 AF-FOV 的来源，以及 SMOS L1A/L1B/L1C 各级数据。建议开始做任务前先读一遍。
-
-笔记需要 Jupyter 内核，交互图还需要额外安装几个包（`scipy`、`ipywidgets`、`ipykernel`），经过验证的版本见笔记第 0 节。
-
 ## 环境要求
 
 Python 3.9+，`numpy`、`torch`、`matplotlib`。加载数据集大约需要 4 GB 可用内存。
