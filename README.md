@@ -13,6 +13,9 @@ your result against an RFI-free reference.
 SMOS_Pipeline/
 ├── run_pipeline.py        # entry point -- implement denoise() here
 ├── smos_pipeline.py       # inversion, metrics and plotting (no need to modify)
+├── SMOS_en.ipynb          # background notes on the SMOS system model (English)
+├── SMOS.ipynb             # the same notes in Chinese
+├── LICENSE
 ├── Data/
 │   ├── SMOS_Evaluation_Datasets.pt   # 12,796 samples
 │   └── smos_geometry.npz             # imaging matrix, pixel coordinates, AF-FOV mask
@@ -21,6 +24,17 @@ SMOS_Pipeline/
 
 The two data files are not included in the git repository. Obtain them from the course
 instructor and put them in `Data/` (see [Data/README.md](Data/README.md)).
+
+## Background notes
+
+`SMOS_en.ipynb` (English) and `SMOS.ipynb` (Chinese) explain the physics and signal processing
+behind this pipeline: the MIRAS Y-shaped array, baselines and the (u,v) coverage, how visibilities
+relate to the brightness temperature, fringe washing, hexagonal sampling and the origin of the
+AF-FOV, and the SMOS L1A/L1B/L1C data levels. Reading them before starting the task is
+recommended.
+
+The notebooks need a Jupyter kernel and a few extra packages for the interactive figures
+(`scipy`, `ipywidgets`, `ipykernel`). See section 0 of the notebook for the tested versions.
 
 ## Requirements
 
