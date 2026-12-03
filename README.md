@@ -25,6 +25,9 @@ SMOS_Pipeline/
 The two data files are not included in the git repository. Obtain them from the course
 instructor and put them in `Data/` (see [Data/README.md](Data/README.md)).
 
+For your convenience, the compiled 
+SMOS.ipynb is available at https://lyklbw.github.io/blog/tech/SMOS.
+
 ## Requirements
 
 Python 3.9+, `numpy`, `torch`, `matplotlib`. About 4 GB of free RAM is needed to load the dataset.
